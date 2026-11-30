@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://labexperiment80-alt.github.io/"><img src="./assets/portfolio-preview.svg" width="100%" alt="Open Vighnesh Chiliveri’s colorful portfolio website" /></a>
+  <a href="https://vighneshchiliveri.github.io/vighneshchiliveri/"><img src="./assets/portfolio-preview.svg" width="100%" alt="Open Vighnesh Chiliveri’s colorful portfolio website" /></a>
   <h1>Vighnesh Chiliveri</h1>
   <p><strong>Python Developer</strong> · Curious builder · Lifelong learner</p>
-  <p><a href="https://labexperiment80-alt.github.io/"><img src="https://img.shields.io/badge/EXPLORE-My%20Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a> <a href="https://github.com/vighneshchiliveri/NCERT"><img src="https://img.shields.io/badge/FEATURED-NCERT%20Study%20Portal-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="Featured NCERT project" /></a></p>
+  <p><a href="https://vighneshchiliveri.github.io/vighneshchiliveri/"><img src="https://img.shields.io/badge/EXPLORE-My%20Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a> <a href="https://github.com/vighneshchiliveri/NCERT"><img src="https://img.shields.io/badge/FEATURED-NCERT%20Study%20Portal-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="Featured NCERT project" /></a></p>
   <sub>Thoughtful projects, colourful ideas, and a little motion.</sub>
 </div>
 
@@ -18,6 +18,6 @@
 
 ### 🤝 Connect
 
-[GitHub profile](https://github.com/labexperiment80-alt) · [Open the portfolio](https://labexperiment80-alt.github.io/)
+[GitHub profile](https://github.com/vighneshchiliveri) · [Open the portfolio](https://vighneshchiliveri.github.io/vighneshchiliveri/)
 
-<sub>Upload these files to the profile repository and enable GitHub Pages to activate the live site.</sub>
+<sub>The animated portfolio is hosted with GitHub Pages.</sub>
