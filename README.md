@@ -1,46 +1,23 @@
 <div align="center">
-  <h1>VIGHNESH CHILIVERI</h1>
-  <p><strong>Python Developer</strong> &nbsp;·&nbsp; Curious builder &nbsp;·&nbsp; Lifelong learner</p>
-  <p>
-    <img src="https://img.shields.io/badge/Python-Developer-1f6feb?style=for-the-badge&logo=python&logoColor=white" alt="Python Developer" />
-    <img src="https://img.shields.io/badge/Focus-Practical%20software-0f766e?style=for-the-badge" alt="Focus: practical software" />
-  </p>
+  <a href="https://labexperiment80-alt.github.io/"><img src="./assets/portfolio-preview.svg" width="100%" alt="Open Vighnesh Chiliveri’s colorful portfolio website" /></a>
+  <h1>Vighnesh Chiliveri</h1>
+  <p><strong>Python Developer</strong> · Curious builder · Lifelong learner</p>
+  <p><a href="https://labexperiment80-alt.github.io/"><img src="https://img.shields.io/badge/EXPLORE-My%20Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a> <a href="https://github.com/vighneshchiliveri/NCERT"><img src="https://img.shields.io/badge/FEATURED-NCERT%20Study%20Portal-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="Featured NCERT project" /></a></p>
+  <sub>Thoughtful projects, colourful ideas, and a little motion.</sub>
 </div>
 
 ---
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="middle">
-      <img src="./assets/vighnesh-profile.png" width="260" alt="Vighnesh Chiliveri — cool-toned professional portrait" />
-    </td>
-    <td width="66%" valign="middle">
-      <h2>Building useful things with Python.</h2>
-      <p>I enjoy turning ideas into clear, practical software and continuously improving through hands-on projects.</p>
-      <p><strong>Currently focused on</strong><br />Python · Problem solving · Learning by building</p>
-      <p><a href="https://github.com/labexperiment80-alt">Explore my GitHub profile →</a></p>
-    </td>
-  </tr>
-</table>
+### ✨ Featured work
 
----
+**[NCERT Study Portal](https://github.com/vighneshchiliveri/NCERT)** — Student-focused NCERT-aligned learning content for Classes 6–8 across English, Mathematics, Science, and Social Science.
 
-<h3 align="center">TECHNOLOGY</h3>
+### 🧰 Toolkit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 
-<h3 align="center">A LITTLE ABOUT HOW I WORK</h3>
+### 🤝 Connect
 
-<table>
-  <tr>
-    <td align="center" width="33%"><strong>01</strong><br />Keep it clear</td>
-    <td align="center" width="33%"><strong>02</strong><br />Build with purpose</td>
-    <td align="center" width="33%"><strong>03</strong><br />Keep learning</td>
-  </tr>
-</table>
+[GitHub profile](https://github.com/labexperiment80-alt) · [Open the portfolio](https://labexperiment80-alt.github.io/)
 
-<div align="center">
-  <sub>Thanks for stopping by — feel free to explore my repositories.</sub>
-</div>
+<sub>Upload these files to the profile repository and enable GitHub Pages to activate the live site.</sub>

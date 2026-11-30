@@ -1,0 +1,7 @@
+const menu=document.querySelector('.menu'),links=document.querySelector('.links'),role=document.querySelector('#role');
+menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));menu.setAttribute('aria-label',open?'Open navigation':'Close navigation');links?.classList.toggle('open',!open)});
+links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu?.setAttribute('aria-expanded','false');links.classList.remove('open')}));
+document.querySelector('#year').textContent=new Date().getFullYear();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,items=document.querySelectorAll('.reveal');
+if('IntersectionObserver'in window&&!reduced){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});items.forEach(el=>observer.observe(el))}else items.forEach(el=>el.classList.add('visible'));
+if(role&&!reduced){const words=['Building with Python.','Learning by making.','Turning ideas into useful things.'];let i=0;setInterval(()=>{i=(i+1)%words.length;role.classList.add('changing');setTimeout(()=>{role.textContent=words[i];role.classList.remove('changing')},220)},3000)}
